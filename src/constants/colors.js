@@ -1,0 +1,40 @@
+/**
+ * Shriva Jewels brand color palette extracted from https://www.shriva.store/
+ */
+export const COLORS = {
+  cream: '#faf5ee',
+  creamOverlay: 'rgba(250, 245, 238, 0.95)',
+  sand: '#f1e6d5',
+  sandLight: 'rgba(241, 230, 213, 0.45)',
+  sandTint: 'rgba(241, 230, 213, 0.65)',
+  maroon: '#62190d',
+  maroonDeep: '#4a1109',
+  maroonSoft: 'rgba(98, 25, 13, 0.1)',
+  maroonBorder: 'rgba(98, 25, 13, 0.25)',
+  ink: '#3a2620',
+  inkSoft: 'rgba(58, 38, 32, 0.85)',
+  muted: '#6b564d',
+  mutedSoft: 'rgba(107, 86, 77, 0.7)',
+  line: '#e4d5c0',
+  lineLight: 'rgba(228, 213, 192, 0.55)',
+  marqueeBg: '#1b0a05',
+  marqueeBorder: '#3d160c',
+  marqueeText: '#f4e8dc',
+  heroGold: '#e8c89b',
+  amberLight: '#fde68a',
+  amber: '#fbbf24',
+  amberDark: '#f59e0b',
+  white: '#ffffff',
+  whiteGlass: 'rgba(255, 255, 255, 0.85)',
+  black: '#000000',
+  scrimLight: 'rgba(0, 0, 0, 0.28)',
+  scrimDark: 'rgba(0, 0, 0, 0.65)',
+  danger: '#b91c1c',
+  dangerSoft: 'rgba(185, 28, 28, 0.08)',
+  success: '#047857',
+  successDeep: '#065f46',
+  successSoft: 'rgba(4, 120, 87, 0.1)',
+  stoneDark: '#0c0a09',
+};
+
+export default COLORS;
